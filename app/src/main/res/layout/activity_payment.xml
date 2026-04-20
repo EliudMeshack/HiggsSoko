@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".PaymentActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MakePayment"
+        android:textAlignment="center"
+        android:padding="8dp"
+        android:textSize="30sp"
+        android:background="@drawable/shape"
+        android:textColor="#FFA000"/>
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="10dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:orientation="vertical">
+<!--         product name goes here -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product name"
+                android:textColor="#0097A7"
+                android:textSize="20sp"
+                android:id="@+id/product_name"
+                android:textAlignment="center"/>
+
+<!--            product photo goes here-->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/ic_launcher_background"
+                android:id="@+id/product_photo"
+                android:scaleType="centerCrop"/>
+
+<!--            product description goes here-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product description"
+                android:id="@+id/product_description"
+                android:textColor="#C2185B"
+                android:textSize="20sp"/>
+<!--            product cost-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ksh 20,0000"
+                android:id="@+id/product_cost"
+                android:textSize="30sp"
+                android:textColor="#FBC02D"
+                android:layout_marginTop="10dp"/>
+
+<!--            phone goes here-->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint=" 📧 Enter phone +254"
+                android:id="@+id/phone"
+                android:textSize="18dp"
+                android:background="@drawable/editshape"
+                android:layout_marginTop="10dp"/>
+
+<!--            button goes here-->
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/purchase"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="90dp"
+                android:layout_marginRight="90dp"
+                android:text="Purchase Now"
+                android:backgroundTint="#C2185B"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

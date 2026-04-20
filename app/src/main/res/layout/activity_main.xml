@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#D32F2F"
+        android:textSize="25dp"
+        android:textAlignment="center"
+        android:padding="20dp"
+        android:fontFamily="sans-serif"
+        android:text=" 💻 E-TECH COMPUTERS 💻"
+        android:background="@drawable/shape"/>
+<!--    make the button to be horizontal-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2">
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Signup"
+            android:layout_weight="1"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="20dp"
+            android:textSize="30sp"
+            android:backgroundTint="#F57C00"
+            android:id="@+id/Signup"/>
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Signin"
+            android:textSize="30sp"
+            android:layout_weight="1"
+            android:layout_marginStart="20dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="20dp"
+
+            android:backgroundTint="#F57C00"
+            android:id="@+id/Signin"/>
+
+    </LinearLayout>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About us"
+        android:id="@+id/about"
+        >
+
+    </Button>
+    <!--    search goes here-->
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint=" 🔎 Search products..."
+        android:background="@drawable/editshape"
+        android:layout_marginTop="10dp"/>
+
+<!--    progress bar goes here-->
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar"/>
+<!--    recyclerview goes here-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:listitem="@layout/single_item" />
+    !--  footer goes here-->
+    <include layout="@layout/footer"/>
+
+</LinearLayout>
